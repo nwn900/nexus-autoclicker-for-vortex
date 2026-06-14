@@ -15,7 +15,7 @@ This script uses AutoHotkey v1 command syntax such as `ImageSearch, ...` and `Mo
 ## Setup
 
 1. Install AutoHotkey v1.1.
-2. Put your button screenshots in the `buttons` folder.
+2. Use the provided button screenshots or put your own button screenshots in the `buttons` folder instead.
 3. Open `Vortex automation.ahk`.
 4. If your button screenshots live somewhere else, change this line:
 
