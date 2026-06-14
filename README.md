@@ -16,7 +16,7 @@ This script uses AutoHotkey v1 command syntax such as `ImageSearch, ...` and `Mo
 
 1. Install AutoHotkey v1.1.
 2. Put your button screenshots in the `buttons` folder.
-3. Open `Wabbajack automation.ahk`.
+3. Open `Vortex automation.ahk`.
 4. If your button screenshots live somewhere else, change this line:
 
 ```ahk
@@ -33,7 +33,7 @@ The repo includes three BMP button screenshots in `buttons/` as a starting point
 
 ## Usage
 
-Double-click `Wabbajack automation.ahk` with a Nexus Mods download page visible. The script will keep scanning the screen, click matching button images, move the cursor back near the bottom-left corner, and show a small status tooltip.
+Double-click `Vortex automation.ahk` with a Nexus Mods download page visible. The script will keep scanning the screen, click matching button images, move the cursor back near the bottom-left corner, and show a small status tooltip.
 
 To stop it, right-click the AutoHotkey tray icon and choose **Exit**.
 

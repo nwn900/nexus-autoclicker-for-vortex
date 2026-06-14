@@ -11,7 +11,7 @@ ScanCount := 0
 
 if (ImageFiles.Length() = 0)
 {
-    MsgBox, 16, Wabbajack automation, No image files found in:`n%ImageFolder%
+    MsgBox, 16, Vortex automation, No image files found in:`n%ImageFolder%
     ExitApp
 }
 
