@@ -1,6 +1,6 @@
 # Wabbajack to Vortex Nexus Autoclicker
 
-Small AutoHotkey helper for clicking Nexus Mods download buttons during Wabbajack/Vortex modlist downloads.
+Small AutoHotkey helper for clicking Nexus Mods download buttons during Vortex modlist downloads.
 
 The script searches the screen for button screenshots in a folder and clicks the center of the first matching image it finds. It was inspired by [parsiad/nexus-autodl](https://github.com/parsiad/nexus-autodl), but this version is a lightweight AutoHotkey script instead of a packaged app.
 
