@@ -1,0 +1,12 @@
+# AutoHotkey compiled output
+*.exe
+
+# Local editor and OS files
+.vscode/
+.idea/
+Thumbs.db
+Desktop.ini
+
+# Logs and temporary files
+*.log
+*.tmp
