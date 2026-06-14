@@ -1,4 +1,4 @@
-# Wabbajack to Vortex Nexus Autoclicker
+# Nexus Autoclicker for Vortex App
 
 Small AutoHotkey helper for clicking Nexus Mods download buttons during Vortex modlist downloads.
 
