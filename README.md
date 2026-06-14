@@ -33,19 +33,9 @@ The repo includes three BMP button screenshots in `buttons/` as a starting point
 
 ## Usage
 
-Double-click `Vortex automation.ahk` with a Nexus Mods download page visible. The script will keep scanning the screen, click matching button images, move the cursor back near the bottom-left corner, and show a small status tooltip.
+Double-click `Vortex automation.ahk` with a Nexus Mods download page visible. The script will keep scanning the screen, click matching button images, and move the cursor back near the bottom-left corner.
 
 To stop it, right-click the AutoHotkey tray icon and choose **Exit**.
-
-## Tuning
-
-If the script searches but does not find the button, try adjusting:
-
-```ahk
-ImageVariation := 20
-```
-
-Higher values tolerate more color variation, but can increase false matches.
 
 ## Troubleshooting
 

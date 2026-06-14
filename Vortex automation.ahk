@@ -6,8 +6,6 @@ CoordMode, Mouse
 ; Put your button screenshots in this folder, or change this path to your own button image folder.
 ImageFolder := A_ScriptDir . "\buttons"
 ImageFiles := LoadImageFiles(ImageFolder)
-ImageVariation := 20
-ScanCount := 0
 
 if (ImageFiles.Length() = 0)
 {
@@ -21,24 +19,16 @@ HomeY := A_ScreenHeight - 50   ; distance from bottom
 
 Loop
 {
-    ScanCount++
     FoundImage := false
-    SearchError := ""
 
     ; Look for any image in the folder
     for Index, ImageInfo in ImageFiles
     {
         ImagePath := ImageInfo.Path
-        ImageSearchOptions := "*" . ImageVariation . " " . ImagePath
-        ImageSearch, FoundX, FoundY, 0, 0, A_ScreenWidth, A_ScreenHeight, %ImageSearchOptions%
+        ImageSearch, FoundX, FoundY, 0, 0, A_ScreenWidth, A_ScreenHeight, %ImagePath%
         if (ErrorLevel = 0)  ; found
         {
             FoundImage := ImageInfo
-            break
-        }
-        else if (ErrorLevel = 2)
-        {
-            SearchError := ImagePath
             break
         }
     }
@@ -47,19 +37,12 @@ Loop
     {
         ClickX := FoundX + (FoundImage.Width // 2)
         ClickY := FoundY + (FoundImage.Height // 2)
-        ShowStatus("Matched " . FoundImage.Name . " at " . ClickX . "," . ClickY)
         MouseClick, left, %ClickX%, %ClickY%
         Sleep, 500
         GoHome()
     }
-    else if (SearchError != "")
-    {
-        ShowStatus("ImageSearch error: " . SearchError)
-        Sleep, 1000
-    }
     else
     {
-        ShowStatus("Searching " . ImageFiles.Length() . " images, no match. Scan " . ScanCount)
         Sleep, 500
     }
 }
@@ -133,9 +116,4 @@ GoHome()
 {
     global HomeX, HomeY
     MouseMove, HomeX, HomeY, 10  ; "10" = smooth movement speed (higher = slower)
-}
-
-ShowStatus(StatusText)
-{
-    ToolTip, %StatusText%, 20, 20
 }
