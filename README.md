@@ -42,6 +42,8 @@ To stop it, right-click the AutoHotkey tray icon and choose **Exit**.
 If downloading does not work for some reason:
 
 - Disable uBlock or other ad blockers in the browser, as Nexus Mods does not like them.
+- If you have a DNS adblocker installed, disable these too.
+- Download the first mod in a given collection manually and activate the script only then.
 - Make your own button screenshots. Try to include only the text inside the button, with the smallest practical amount of background.
 - Avoid button borders in screenshots, because borders often prevent `ImageSearch` from finding the button reliably.
 - Make sure the browser zoom level and Windows scaling match the setup used when the screenshots were captured.
